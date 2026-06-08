@@ -1,0 +1,13 @@
+# Sensitive environment variables
+.env
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# BigQuery / CLI artifacts
+*.log
